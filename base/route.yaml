@@ -1,0 +1,13 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: openhands-route
+  namespace: openhands
+spec:
+  to:
+    kind: Service
+    name: openhands-service
+  port:
+    targetPort: 3000
+  tls:
+    termination: edge
